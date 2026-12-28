@@ -41,7 +41,13 @@ To verify that the registration form accepts valid information and displays appr
 
 **Expected Result:** Required field validation messages should appear.
 
-**Status:** Not Run
+**Status:** 
+**Actual Result:** The form displayed red validation borders and warning icons for required fields. Submission was prevented.
+
+**Status:** PASSED
+
+**Evidence:** Screenshot of the form showing validation indicators and blocked submission.
+
 
 ---
 
