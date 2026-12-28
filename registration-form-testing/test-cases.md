@@ -23,7 +23,13 @@ To verify that the registration form accepts valid information and displays appr
 
 **Expected Result:** Registration should complete successfully.
 
-**Status:** Not Run
+**Status:** 
+**Actual Result:** The form accepted the entered information and displayed a successful submission confirmation with a summary of the submitted data.
+
+**Status:** PASSED
+
+**Evidence:** Screenshot of the successful submission confirmation.
+
 
 ---
 
